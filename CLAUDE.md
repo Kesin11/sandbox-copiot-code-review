@@ -1,24 +1,24 @@
 # CLAUDE.md
 
-## Project Overview
+## プロジェクト概要
 
-This repository is an experiment to explore whether instructions files for Claude Code and GitHub Copilot code review can be shared in a common format.
+Claude Code と GitHub Copilot code review の instructions ファイルを共通フォーマットで共有できるかを検証するための実験リポジトリ。
 
-## Tech Stack
+## 技術スタック
 
-- **Runtime**: Node.js 24 (managed via mise)
-- **Language**: TypeScript (ESM)
-- **Package Manager**: npm
+- **ランタイム**: Node.js 24 (mise で管理)
+- **言語**: TypeScript (ESM)
+- **パッケージマネージャー**: npm
 
-Node.js 24 can execute `.ts` files directly, so `tsc` and `tsconfig.json` are not needed.
+Node.js 24 は `.ts` ファイルを直接実行できるため、`tsc` および `tsconfig.json` は不要。
 
-## Commands
+## コマンド
 
-- **Run tests**: `node --test tests/**/*.test.ts`
+- **テスト実行**: `node --test tests/**/*.test.ts`
 
-## Project Structure
+## ディレクトリ構成
 
-- `src/` - Source files (`.ts`)
-- `tests/` - Test files (`.test.ts`)
-- `mise.toml` - Node.js version management
-- `package.json` - Project configuration
+- `src/` - ソースファイル (`.ts`)
+- `tests/` - テストファイル (`.test.ts`)
+- `mise.toml` - Node.js バージョン管理
+- `package.json` - プロジェクト設定

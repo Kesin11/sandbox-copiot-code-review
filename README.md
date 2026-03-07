@@ -1,6 +1,6 @@
 # sandbox-copiot-code-review
-Verify GitHub Copilot code review
+GitHub Copilot code review の検証
 
 ## About
 
-This repository is an experiment to explore whether instructions files for Claude Code and GitHub Copilot code review can be shared in a common format.
+Claude Code と GitHub Copilot code review の instructions ファイルを共通フォーマットで共有できるかを検証するための実験リポジトリ。
