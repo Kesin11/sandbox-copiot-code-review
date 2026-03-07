@@ -1,6 +1,7 @@
 ---
 paths:
   - "tests/**/*.ts"
+applyTo: "tests/**/*.ts"
 ---
 
 # tests/ ファイルのテストスタイルルール

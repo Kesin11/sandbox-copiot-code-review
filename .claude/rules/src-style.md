@@ -1,6 +1,7 @@
 ---
 paths:
   - "src/**/*.ts"
+applyTo: "src/**/*.ts"
 ---
 
 # src/ ファイルのコーディングルール

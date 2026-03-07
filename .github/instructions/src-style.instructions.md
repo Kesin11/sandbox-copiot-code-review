@@ -1,0 +1,1 @@
+../../.claude/rules/src-style.md
