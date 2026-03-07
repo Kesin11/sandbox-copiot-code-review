@@ -10,7 +10,9 @@ Claude Code と GitHub Copilot code review の instructions ファイルを共�
 - **言語**: TypeScript (ESM)
 - **パッケージマネージャー**: npm
 
-Node.js 24 は `.ts` ファイルを直接実行できるため、`tsc` および `tsconfig.json` は不要。
+Node.js 24 は `.ts` ファイルを直接実行できるため、`tsc` および `tsconfig.json` は**絶対に不要**。
+
+> **重要**: このプロジェクトでは `tsc` コマンドの使用、`tsconfig.json` の作成・編集は禁止。TypeScript のコンパイルは Node.js 24 のネイティブ実行に完全に依存する。`tsc` や `tsconfig.json` を提案・使用してはならない。
 
 ## コマンド
 
