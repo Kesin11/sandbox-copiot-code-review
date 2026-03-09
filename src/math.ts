@@ -3,9 +3,6 @@ export function add(a: number, b: number): number {
 }
 
 export function sum(numbers: number[]): number {
-  let total = 0;
-  for (const n of numbers) {
-    total += n;
-  }
+  const total = numbers.reduce((acc, n) => acc + n, 0);
   return total;
 }
